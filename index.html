@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NATAHOMES — каталог недвижимости</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="index.html" class="logo">NATA<span>HOMES</span></a>
+  </header>
+
+  <main class="page">
+    <section class="head">
+      <h1>Каталог недвижимости</h1>
+    </section>
+
+    <section class="filters">
+      <select id="typeFilter">
+        <option value="">Тип жилья</option>
+        <option value="Квартира">Квартира</option>
+        <option value="Пентхаус">Пентхаус</option>
+        <option value="Вилла">Вилла</option>
+      </select>
+
+      <select id="roomsFilter">
+        <option value="">Комнат</option>
+        <option value="1+1">1+1</option>
+        <option value="2+1">2+1</option>
+        <option value="3+1">3+1</option>
+        <option value="4+1">4+1</option>
+      </select>
+
+      <select id="districtFilter">
+        <option value="">Район</option>
+        <option value="Gazipaşa">Gazipaşa</option>
+        <option value="Kargıcak">Kargıcak</option>
+        <option value="Mahmutlar">Mahmutlar</option>
+        <option value="Kestel">Kestel</option>
+        <option value="Tosmur">Tosmur</option>
+        <option value="Oba">Oba</option>
+        <option value="Alanya">Alanya</option>
+      </select>
+
+      <button id="resetBtn">Сбросить</button>
+    </section>
+
+    <section id="grid" class="grid"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
